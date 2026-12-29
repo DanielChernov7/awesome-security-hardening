@@ -394,6 +394,7 @@ See also [Active Directory](#active-directory) and [ADFS](#adfs) below.
 ### GNU/Linux
 
 - [Linux Server Hardener](https://github.com/pratiktri/server_init_harden) - for Debian/Ubuntu (2019)
+- [NoctHost SSHD Config Generator](https://nocthost.com/tools/sshd-config-generator) - Free client-side browser tool that generates hardened OpenSSH `sshd_config` files for Linux servers.
 - [Bastille Linux](http://bastille-linux.sourceforge.net/) - outdated
 
 ### Windows
